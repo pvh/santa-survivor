@@ -306,11 +306,12 @@ Run `pnpm preview:static` to [preview the build locally](http://127.0.0.1:4211/)
 
 ```sh
 pnpm build:patchwork
-pushwork init --sub patchwork   # the first time
-pushwork sync patchwork         # after that
+cd patchwork
+pushwork init --shape patchwork-folder --artifact-dir dist   # the first time
+pushwork sync                                                # after that
 ```
 
-Pushwork prints the package’s `automerge:` URL. Add it to your Patchwork packages, then open `#frame=santa-survivor` to start a room. The address changes to `#doc=automerge:<room>&frame=santa-survivor`, where the document is the room itself. Rooms record the package that created them, so Patchwork can offer to load the game for a friend who opens an invite without it.
+These commands are for pushwork 2. `pushwork url` prints the package’s `automerge:` URL. Add it to your Patchwork packages, then open `#frame=santa-survivor` to start a room. The address changes to `#doc=automerge:<room>&frame=santa-survivor`, where the document is the room itself. Rooms record the package that created them, so Patchwork can offer to load the game for a friend who opens an invite without it.
 
 ### Publish to Cloudflare Workers
 
